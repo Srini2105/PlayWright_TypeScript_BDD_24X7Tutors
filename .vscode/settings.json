@@ -1,0 +1,5 @@
+{
+  // Lets the Cucumber extension link feature-file steps to their step definitions.
+  "cucumber.features": ["features/**/*.feature"],
+  "cucumber.glue": ["src/steps/**/*.ts"]
+}

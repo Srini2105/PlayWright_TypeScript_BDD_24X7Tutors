@@ -1,0 +1,16 @@
+node_modules/
+test-results/
+playwright-report/
+
+# Test files generated from the .feature files by bddgen
+.features-gen/
+
+# Local settings and saved login sessions: never commit these
+.env
+.auth/
+
+# Editor and OS clutter
+*.log
+Thumbs.db
+.DS_Store
+~$*

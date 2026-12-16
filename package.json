@@ -1,0 +1,26 @@
+{
+  "name": "playwright-typescript-bdd-24x7",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BDD UI test automation framework for the Tutors24x7 Tuition Hub site, using Playwright, playwright-bdd and TypeScript",
+  "scripts": {
+    "bddgen": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:smoke": "bddgen && playwright test --grep @smoke",
+    "test:regression": "bddgen && playwright test --grep @regression",
+    "test:firefox": "bddgen && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/run-browser.ts firefox",
+    "test:webkit": "bddgen && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/run-browser.ts webkit",
+    "test:all-browsers": "bddgen && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/run-browser.ts all",
+    "test:ui": "bddgen && playwright test --ui",
+    "browsers:install": "playwright install chromium firefox webkit",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "playwright-bdd": "^9.2.1",
+    "typescript": "^7.0.2"
+  }
+}
